@@ -9,7 +9,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Button, PageHeader, Pill, Whisper, cx } from "@/components/ui";
 import { FLOWS, KCEL, MODES, STAGES, type CircleMode } from "@/lib/content/circle";
 import { ENGINE_BY_ID } from "@/lib/content/framework";
-import { ago, circleTakeaway, circleTitle, uid, useStore, type Circle } from "@/lib/store";
+import { circleHref, ago, circleTakeaway, circleTitle, uid, useStore, type Circle } from "@/lib/store";
 
 const MODE_TONE: Record<CircleMode, string> = {
   guided: "var(--color-sun)",
@@ -30,7 +30,7 @@ function CirclesPage() {
     const now = new Date().toISOString();
     const c: Circle = { id: uid(), mode, createdAt: now, updatedAt: now, step: 0, phase: "thinking", a: {}, share: "none" };
     setMe((m) => ({ ...m, circles: [c, ...m.circles] }));
-    router.push(`/my/circles/${c.id}`);
+    router.push(circleHref(c.id));
   };
   const pick = (mode: CircleMode) => {
     if (mode === "accelerated" && closed.length === 0) setWarn(true);
@@ -133,7 +133,7 @@ function Row({ c }: { c: Circle }) {
   return (
     <li>
       <Link
-        href={`/my/circles/${c.id}`}
+        href={circleHref(c.id)}
         className={cx(
           "group flex flex-wrap items-center gap-x-5 gap-y-2 rounded-2xl border px-5 py-4 transition-all hover:shadow-soft",
           c.phase === "reality" ? "border-ink bg-ink text-paper" : "border-line bg-card hover:border-ink/30",

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { gated } from "@/components/shell/Shell";
-import { useParams, useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowLeft, ArrowRight, Check, DoorOpen, EyeOff, LifeBuoy, Trash2 } from "lucide-react";
@@ -17,7 +17,7 @@ const arr = (v: Answer | undefined) => (Array.isArray(v) ? v : []);
 const rec = (v: Answer | undefined) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
 
 function CircleSessionInner() {
-  const { id } = useParams<{ id: string }>();
+  const id = useSearchParams().get("id") ?? "";
   const router = useRouter();
   const { state, setMe } = useStore();
   const circle = state.me.circles.find((c) => c.id === id);

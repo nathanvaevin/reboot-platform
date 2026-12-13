@@ -8,7 +8,7 @@ import { ArrowUpRight, Crosshair } from "lucide-react";
 import { Button, Card, PageHeader, Pill, Whisper, Write, cx } from "@/components/ui";
 import { ENGINE_ICONS, EngineSystem } from "@/components/viz/EngineSystem";
 import { ENGINES, ENGINE_BY_ID, ENGINE_LINKS, TOOL_BY_ID, type EngineId } from "@/lib/content/framework";
-import { ago, circleTitle, useStore } from "@/lib/store";
+import { circleHref, ago, circleTitle, useStore } from "@/lib/store";
 
 function SystemPage() {
   const { state, setMe } = useStore();
@@ -124,7 +124,7 @@ function SystemPage() {
                     <ul className="mt-2 grid grid-cols-1 gap-1.5">
                       {circles.map((c) => (
                         <li key={c.id}>
-                          <Link href={`/my/circles/${c.id}`} className="group flex items-center justify-between gap-3 rounded-xl px-3 py-2 hover:bg-sand">
+                          <Link href={circleHref(c.id)} className="group flex items-center justify-between gap-3 rounded-xl px-3 py-2 hover:bg-sand">
                             <span className="min-w-0 truncate text-[14.5px] font-medium">{circleTitle(c)}</span>
                             <span className="flex shrink-0 items-center gap-2 text-xs text-mist">
                               {c.phase === "reality" ? <Pill tone="ink">In reality</Pill> : c.phase === "done" ? <Pill tone="teal">Closed</Pill> : <Pill>Thinking</Pill>}

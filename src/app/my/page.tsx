@@ -9,7 +9,7 @@ import { CompassViz } from "@/components/viz/CompassViz";
 import { EngineSystem } from "@/components/viz/EngineSystem";
 import { KCEL, MODES } from "@/lib/content/circle";
 import { ENGINE_BY_ID, MINDSETS, OUTCOMES, type MindsetId } from "@/lib/content/framework";
-import { ago, circleTakeaway, circleTitle, compassFilled, fmtDate, useStore } from "@/lib/store";
+import { circleHref, ago, circleTakeaway, circleTitle, compassFilled, fmtDate, useStore } from "@/lib/store";
 
 const up = (i: number) => ({ initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.5, delay: i * 0.06 } });
 
@@ -30,8 +30,8 @@ function Dashboard() {
 
   // Recommended next actions: derived from what is actually in the account.
   const next: { label: string; why: string; href: string }[] = [];
-  if (away[0]) next.push({ label: "Come back to your Circle when reality has answered", why: `You're trying: ${typeof away[0].a.couldTry === "string" ? away[0].a.couldTry : "something small"}`, href: `/my/circles/${away[0].id}` });
-  if (thinking[0]) next.push({ label: "Pick up the Circle you left open", why: circleTitle(thinking[0]), href: `/my/circles/${thinking[0].id}` });
+  if (away[0]) next.push({ label: "Come back to your Circle when reality has answered", why: `You're trying: ${typeof away[0].a.couldTry === "string" ? away[0].a.couldTry : "something small"}`, href: circleHref(away[0].id) });
+  if (thinking[0]) next.push({ label: "Pick up the Circle you left open", why: circleTitle(thinking[0]), href: circleHref(thinking[0].id) });
   if (!me.beliefs.some((b) => b.text.trim())) next.push({ label: "Run the Origin Audit", why: "You can't rewrite a story you haven't read yet.", href: "/my/compass" });
   if (drafted < 4) next.push({ label: drafted ? "Finish your Compass Draft" : "Draft your Life Compass", why: `${drafted} of 4 directions drafted.`, href: "/my/compass" });
   if (!me.circles.length) next.push({ label: "Start your first Learning Circle", why: "Not sure? Start with the Guided Circle.", href: "/my/circles" });
@@ -41,8 +41,8 @@ function Dashboard() {
 
   const timeline = [
     ...me.compassVersions.map((v) => ({ date: v.date, icon: Bookmark, text: "Kept a snapshot of my Life Compass", href: "/my/compass" })),
-    ...me.circles.map((c) => ({ date: c.createdAt, icon: CircleDot, text: `Started a ${MODES.find((m) => m.id === c.mode)!.name} Circle — ${circleTitle(c)}`, href: `/my/circles/${c.id}` })),
-    ...closed.map((c) => ({ date: c.updatedAt, icon: RefreshCw, text: `Closed a Circle${c.a.kcel ? ` · ${KCEL.find((k) => k.id === c.a.kcel)?.name}` : ""} — ${circleTakeaway(c) || circleTitle(c)}`, href: `/my/circles/${c.id}` })),
+    ...me.circles.map((c) => ({ date: c.createdAt, icon: CircleDot, text: `Started a ${MODES.find((m) => m.id === c.mode)!.name} Circle — ${circleTitle(c)}`, href: circleHref(c.id) })),
+    ...closed.map((c) => ({ date: c.updatedAt, icon: RefreshCw, text: `Closed a Circle${c.a.kcel ? ` · ${KCEL.find((k) => k.id === c.a.kcel)?.name}` : ""} — ${circleTakeaway(c) || circleTitle(c)}`, href: circleHref(c.id) })),
     ...me.checkins.map((c) => ({ date: c.date, icon: CompassIcon, text: "Took a snapshot of my four outcomes", href: "/my/development" })),
   ].sort((a, b) => b.date.localeCompare(a.date));
 
@@ -65,7 +65,7 @@ function Dashboard() {
         {/* the live Circle */}
         <motion.div {...up(1)}>
           {away[0] ? (
-            <Link href={`/my/circles/${away[0].id}`} className="group relative flex h-full flex-col justify-between overflow-hidden rounded-[2rem] bg-ink p-7 text-paper sm:p-9">
+            <Link href={circleHref(away[0].id)} className="group relative flex h-full flex-col justify-between overflow-hidden rounded-[2rem] bg-ink p-7 text-paper sm:p-9">
               <div className="paper-grid pointer-events-none absolute inset-0 opacity-25 invert" />
               <div className="relative">
                 <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-sun">
@@ -88,7 +88,7 @@ function Dashboard() {
                 </p>
               </div>
               <div className="mt-8">
-                <Button href={thinking[0] ? `/my/circles/${thinking[0].id}` : "/my/circles"} variant="sun">
+                <Button href={thinking[0] ? circleHref(thinking[0].id) : "/my/circles"} variant="sun">
                   {thinking[0] ? "Pick it back up" : "Start a Learning Circle"} <ArrowRight size={16} />
                 </Button>
               </div>
@@ -201,7 +201,7 @@ function Dashboard() {
               <ul className="mt-4 grid gap-4">
                 {closed.filter((c) => circleTakeaway(c)).slice(0, 3).map((c) => (
                   <li key={c.id} className="border-l-2 border-sun pl-4">
-                    <Link href={`/my/circles/${c.id}`} className="display-sm block text-[1.2rem] leading-snug hover:text-teal-deep">“{circleTakeaway(c)}”</Link>
+                    <Link href={circleHref(c.id)} className="display-sm block text-[1.2rem] leading-snug hover:text-teal-deep">“{circleTakeaway(c)}”</Link>
                     <p className="mt-1 flex flex-wrap items-center gap-2 text-xs text-mist">
                       {c.a.kcel && <Pill tone="sun">{KCEL.find((k) => k.id === c.a.kcel)?.name}</Pill>}
                       {c.engine && <span>{ENGINE_BY_ID[c.engine].name}</span>}

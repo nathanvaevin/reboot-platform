@@ -450,6 +450,9 @@ export function useStore() {
 
 /* ---------- small derived helpers shared by several screens ---------- */
 
+/** Link to one Learning Circle. A query string, so the site can be served as static files. */
+export const circleHref = (id: string) => `/my/circles/view?id=${encodeURIComponent(id)}`;
+
 export function circleTitle(c: Circle): string {
   const pick = (k: string) => (typeof c.a[k] === "string" ? (c.a[k] as string).trim() : "");
   if (c.mode === "guided") return pick("gettingToMe") || pick("moment") || "A new Guided Circle";
