@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--ff-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--ff-display), ui-serif, Georgia, serif;
+  --font-hand: var(--ff-hand), "Bradley Hand", cursive;
+}
+
+@theme {
+  /* REBOOT identity — deep navy, teal, warm yellow, balanced neutrals */
+  --color-ink: #0b2233;
+  --color-navy: #12324a;
+  --color-navy-2: #1b4666;
+  --color-teal: #1f7a78;
+  --color-teal-deep: #155e5c;
+  --color-teal-soft: #d8e9e5;
+  --color-sun: #e9b62f;
+  --color-sun-soft: #f9ecc2;
+  --color-amber: #d9822b;
+  --color-amber-ink: #96560f; /* amber for small text: passes contrast on paper */
+  --color-sky: #7aa8c6;
+  --color-sky-soft: #dde9f1;
+  --color-sage: #8ea58c;
+  --color-sage-soft: #e3eadf;
+  --color-paper: #f7f4ed;
+  --color-sand: #eee8da;
+  --color-line: #dcd5c6;
+  --color-mist: #586b79;
+  --color-card: #fffdf8;
+  --color-rose: #b4533f;
+
+  /* The three pillars, as on the book cover */
+  --color-who: #2a5f93;
+  --color-how: #2f7a5c;
+  --color-create: #d9822b;
+
+  --shadow-soft: 0 1px 2px rgb(11 34 51 / 0.04), 0 8px 28px -12px rgb(11 34 51 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(11 34 51 / 0.05), 0 24px 48px -20px rgb(11 34 51 / 0.28);
+
+  --animate-flow: flow 1.6s linear infinite;
+  --animate-drift: drift 9s ease-in-out infinite;
+
+  @keyframes flow {
+    to {
+      stroke-dashoffset: -28;
+    }
+  }
+  @keyframes drift {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-sun);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Editorial display type */
+.display {
+  font-family: var(--font-display);
+  font-variation-settings: "opsz" 144, "SOFT" 30;
+  letter-spacing: -0.022em;
+  line-height: 1.02;
+  font-weight: 420;
+}
+.display-sm {
+  font-family: var(--font-display);
+  font-variation-settings: "opsz" 48, "SOFT" 30;
+  letter-spacing: -0.012em;
+  line-height: 1.12;
+  font-weight: 450;
+}
+
+/* Handwritten margin notes, echoing the workbook */
+.hand {
+  font-family: var(--font-hand);
+  font-size: 1.3em;
+  line-height: 1.05;
+}
+
+/* Marker highlight, as on the workbook cover */
+.marker {
+  background: linear-gradient(
+    180deg,
+    transparent 0 58%,
+    color-mix(in oklab, var(--color-sun) 78%, transparent) 58% 92%,
+    transparent 92%
+  );
+  padding: 0 0.12em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.paper-grid {
+  background-image: radial-gradient(rgb(11 34 51 / 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.writing {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1.5px solid var(--color-line);
+  padding: 0.5rem 0 0.6rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--color-ink);
+  resize: none;
+  transition: border-color 0.2s;
+}
+.writing::placeholder {
+  color: color-mix(in oklab, var(--color-mist) 55%, transparent);
+}
+.writing:focus {
+  outline: none;
+  border-bottom-color: var(--color-teal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
