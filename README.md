@@ -19,6 +19,16 @@ npm run build      # production build
 npm run lint
 ```
 
+Live prototype: **https://nathanvaevin.github.io/reboot-platform/**
+
+### Publishing to GitHub Pages
+
+```bash
+npm run build:pages   # static site in out/, served from /reboot-platform
+```
+
+Then push the contents of `out/` to the `gh-pages` branch. Pages serves that branch.
+
 Requires Node 20+. Built with Next.js 16 (App Router, Cache Components), React 19, TypeScript,
 Tailwind CSS 4 and Motion.
 
