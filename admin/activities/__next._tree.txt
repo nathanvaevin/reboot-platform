@@ -1,0 +1,8 @@
+:HL["/reboot-platform/_next/static/chunks/2bfmpf0_b5ay-.css","style"]
+:HL["/reboot-platform/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reboot-platform/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reboot-platform/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"activities","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
+0:{"b":"M8V0S0UHm2osI3DxH5D2A","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

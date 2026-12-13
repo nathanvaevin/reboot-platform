@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/reboot-platform/_next/static/chunks/3vukl4o2fas30.js"
+3:I[41447,["$2"],"StoreProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+7:"ClientSegmentRoot"
+8:I[92825,["$2"],"$7"]
+9:"/reboot-platform/_next/static/chunks/0is0rqsm73g3k.js"
+a:I[61150,["$2","$9"],"default"]
+10:"$Sreact.suspense"
+11:"/reboot-platform/_next/static/chunks/2qihqn8a0ckj2.js"
+12:"/reboot-platform/_next/static/chunks/323y6g_a1r9h6.js"
+13:"/reboot-platform/_next/static/chunks/09g-ge3wmcw6z.js"
+14:"/reboot-platform/_next/static/chunks/17pn79nnzz7zo.js"
+15:"/reboot-platform/_next/static/chunks/3zakrk77ies5f.js"
+16:I[36957,["$2","$9","$11","$12","$13","$14","$15"],"CircleSession"]
+17:I[97367,["$2"],"OutletBoundary"]
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1f:I[68027,["$2"],"default",1]
+:HL["/reboot-platform/_next/static/chunks/2bfmpf0_b5ay-.css","style"]
+:HL["/reboot-platform/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reboot-platform/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reboot-platform/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+d:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$10",null,{"fallback":["$","div",null,{"className":"h-64 animate-pulse rounded-3xl bg-sand/60"}],"children":["$","$L16",null,{}]}],[["$","script","script-0",{"src":"/reboot-platform/_next/static/chunks/2qihqn8a0ckj2.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/reboot-platform/_next/static/chunks/323y6g_a1r9h6.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/reboot-platform/_next/static/chunks/09g-ge3wmcw6z.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/reboot-platform/_next/static/chunks/17pn79nnzz7zo.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/reboot-platform/_next/static/chunks/3zakrk77ies5f.js","async":true,"nonce":"$undefined"}]],["$","$L17",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
+c:[["children",{"s":"circles","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+6:[["children",{"s":"my","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/reboot-platform/_next/static/chunks/0is0rqsm73g3k.js","async":true,"nonce":"$undefined"}]],["$","$L8",null,{"Component":"$a","slots":{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@b"]}}]]}],"p":false,"v":null},"c":"$Qc"}]]
+0:{"P":null,"c":["","my","circles","view",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/reboot-platform/_next/static/chunks/2bfmpf0_b5ay-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/reboot-platform/_next/static/chunks/3vukl4o2fas30.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","className":"_4Ku_8q_variable cFJRcG_variable FFTSBq_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/reboot-platform/_next/static/chunks/2bfmpf0_b5ay-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"M8V0S0UHm2osI3DxH5D2A"}
+d:C
+b:"$6:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+20:I[27201,["$2"],"IconMark"]
+18:null
+1e:[["$","title","0",{"children":"REBOOT — Learn how you operate"}],["$","meta","1",{"name":"description","content":"REBOOT is a Student Operating System by Koen Klokgieters: know who you are, understand how you operate, and learn from what your system creates."}],["$","link","2",{"rel":"icon","href":"/reboot-platform/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L20","3",{}]]
